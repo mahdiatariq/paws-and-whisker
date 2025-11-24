@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws&Whiskers</title>
+    <link rel="icon" href="images/logo.jpg" type="image/logo.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="nav">
+
+            <!-- Left side: Hamburger + Logo -->
+            <div class="nav-left">
+                <h1>Paws&Whisker</h1>
+            </div>
+
+            <!-- Center: Search -->
+            <div class="nav-center">
+                <input type="text" id="searchInput" placeholder="Search">
+                <img src="svgs/search.svg" alt="Search" class="search-icon">
+            </div>
+
+            <!-- Right side: Heart + Cart -->
+            <div class="nav-right">
+
+                <!-- Heart icon + badge -->
+                <div class="heart-wrapper">
+                    <img id="navheart" src="svgs/heart.svg" alt="Favorites">
+                    <span id="heartcount">0</span>
+                </div>
+
+                <!-- Underlay -->
+                <div id="underlay"></div>
+
+                <!-- HEARTBAR -->
+                <div class="heartbar">
+                    <div class="heartbar-header">
+                        <h2>Your Favorite History</h2>
+                        <img id="heartclose" src="svgs/close.svg" alt="">
+                    </div>
+
+                    <!-- ⭐ Favorite Items Will Be Injected Here -->
+                    <div class="heartbar-list" id="heartbarList"></div>
+
+                    <div class="bottom-area">
+                        <p>Total: <span id="favTotal">0</span></p>
+                        <!-- <button class="btn" id="clearFav">Clear All</button> -->
+                    </div>
+                </div>
+
+                <!-- Hamburger -->
+                <div class="hamburger">
+                    <img id="hamburgerbtn" src="svgs/hamburger.svg" alt="Menu">
+                </div>
+
+                <div id="overlay"></div>
+
+                <!-- SIDEBAR -->
+                <div class="sidebar" id="sidebar">
+                    <div class="sidebar-header">
+                        <h2>Paws & Whiskers</h2>
+                        <img id="closebtn" src="svgs/close.svg" alt="">
+                    </div>
+
+                    <div class="sidebar-links">
+                        <a href="#" data-target="homeSection">All</a>
+                        <a href="#" data-target="sectionSection">Wild Animals</a>
+                        <a href="#" data-target="contactSection">pet Animals</a>
+                        <a href="#" data-target="signinSection">birds</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Category Buttons -->
+    <div class="name">
+        <p class="active">All</p>
+        <p>Wild Animals</p>
+        <p>Pet Animals</p>
+        <p>Birds</p>
+    </div>
+
+    <!-- Cards -->
+    <div class="card-container">
+
+        <div class="card" data-id="1" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image1.jpg" alt="">
+            <h1>Lion & Cub</h1>
+            <p>Strong king of the jungle.</p>
+        </div>
+
+        <div class="card" data-id="2" data-category="pet">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image2.jpg" alt="">
+            <h1>Dog&Cat</h1>
+            <p>Graceful, fast, and loyal friend.</p>
+        </div>
+
+        <div class="card" data-id="3" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image3.jpg" alt="">
+            <h1>Panda</h1>
+            <p>bamboo-loving bear.</p>
+        </div>
+
+        <div class="card" data-id="4" data-category="bird">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image4.jpg" alt="">
+            <h1>Doves</h1>
+            <p>Symbol of peace and purity.</p>
+        </div>
+
+        <div class="card" data-id="5" data-category="pet">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image5.jpg" alt="">
+            <h1>Horse</h1>
+            <p>Calm and beautiful companion.</p>
+        </div>
+
+        <div class="card" data-id="6" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image6.jpg" alt="">
+            <h1>Lion</h1>
+            <p>Fearless leader with a golden mane.</p>
+        </div>
+
+        <div class="card" data-id="7" data-category="pet">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image7.jpg" alt="">
+            <h1>Kitty</h1>
+            <p>The jumping champion!</p>
+        </div>
+
+        <div class="card" data-id="8" data-category="bird">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image8.jpg" alt="">
+            <h1>Penguin</h1>
+            <p>Waddling cutie from icy world.</p>
+        </div>
+
+        <div class="card" data-id="9" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image9.jpg" alt="">
+            <h1>Baby Elephant</h1>
+            <p>Big ears, big heart, tiny steps.</p>
+        </div>
+
+        <div class="card" data-id="10" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image10.jpg" alt="">
+            <h1>Dolphin</h1>
+            <p>playfuland ocean-loving.</p>
+        </div>
+
+        <div class="card" data-id="11" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image11.jpg" alt="">
+            <h1>Panda</h1>
+            <p>Adorable bundle of joy .</p>
+        </div>
+
+        <div class="card" data-id="12" data-category="bird">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image12.jpg" alt="">
+            <h1>Peacock</h1>
+            <p>Proud bird with stunning colors.</p>
+        </div>
+
+        <div class="card" data-id="13" data-category="pet">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image13.jpg" alt="">
+            <h1> Retriever</h1>
+            <p>loyal and everyone's buddy.</p>
+        </div>
+
+        <div class="card" data-id="14" data-category="pet">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image14.jpg" alt="">
+            <h1>Bunny</h1>
+            <p>Soft, shy, and incredibly cute.</p>
+        </div>
+
+        <div class="card" data-id="15" data-category="wild">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image15.jpg" alt="">
+            <h1>Koala</h1>
+            <p>Sleepy tree-hugger.</p>
+        </div>
+
+        <div class="card" data-id="15" data-category="bird">
+            <img class="addtofav" src="svgs/heart.svg" alt="">
+            <img class="card-img" src="images/image16.jpg" alt="">
+            <h1>parrot</h1>
+            <p>Inteligent and strong.</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 paws&whiskers Website | All rights reserved.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
